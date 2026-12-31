@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Connection lines to outer nodes -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeAlpha="0.85"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L30,36 M54,54 L78,36 M54,54 L54,79" />
+    <!-- Outer connected device nodes -->
+    <path
+        android:fillColor="#4FD8C4"
+        android:pathData="M30,30 A6,6 0 1,0 30,42 A6,6 0 1,0 30,30 Z" />
+    <path
+        android:fillColor="#4FD8C4"
+        android:pathData="M78,30 A6,6 0 1,0 78,42 A6,6 0 1,0 78,30 Z" />
+    <path
+        android:fillColor="#4FD8C4"
+        android:pathData="M54,73 A6,6 0 1,0 54,85 A6,6 0 1,0 54,73 Z" />
+    <!-- Center hub circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36 A18,18 0 1,0 54,72 A18,18 0 1,0 54,36 Z" />
+    <!-- Simple Bluetooth symbol inside center hub -->
+    <path
+        android:strokeColor="#1565C0"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M48,47 L60,59 L54,65 L54,43 L60,49 L48,61" />
+</vector>
